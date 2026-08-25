@@ -1,0 +1,169 @@
+.page {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #1a1a2e;
+}
+
+.header h1 {
+  font-size: 1.7rem;
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  color: #5a5a72;
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+}
+
+.prompt-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.prompt-form input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #d0d0dc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.prompt-form input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+.prompt-form button {
+  padding: 12px 20px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.prompt-form button:disabled {
+  background: #b8b4e8;
+  cursor: not-allowed;
+}
+
+.examples {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  padding: 6px 14px;
+  border: 1px solid #d0d0dc;
+  background: white;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  color: #444;
+}
+
+.chip:hover:not(:disabled) {
+  border-color: #6c63ff;
+  color: #6c63ff;
+}
+
+.chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error-banner {
+  background: #fde8e8;
+  color: #b3261e;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.console {
+  background: #12121e;
+  border-radius: 10px;
+  padding: 18px 20px;
+  height: 380px;
+  overflow-y: auto;
+  font-family: "SF Mono", "Fira Code", Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.console-placeholder {
+  color: #666680;
+  font-style: italic;
+}
+
+.log-line {
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #c9c9e0;
+}
+
+.log-main {
+  color: #7ec8ff;
+}
+
+.log-subagent {
+  color: #ffb454;
+  padding-left: 18px;
+  border-left: 2px solid #4a3a1a;
+  margin-left: 4px;
+}
+
+.log-prompt {
+  color: #6cffa8;
+  font-weight: 600;
+}
+
+.log-note {
+  color: #9d9dc4;
+  font-style: italic;
+  padding-left: 18px;
+}
+
+.cursor {
+  color: #6cffa8;
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.final-answer {
+  margin-top: 20px;
+  background: #f2f1ff;
+  border: 1px solid #d8d5ff;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.final-answer-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6c63ff;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.final-answer-text {
+  white-space: pre-wrap;
+  line-height: 1.5;
+  color: #1a1a2e;
+}
